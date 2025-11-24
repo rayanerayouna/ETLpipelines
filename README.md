@@ -74,7 +74,7 @@ The project is implemented using **Python** with a structured **Object-Oriented 
 ### ⚙ Setup
 1. Clone this repository:
    ```bash
-   git clone https://github.com/YoussefTrabelsi1/ETLpipelines.git
+   git clone https://github.com/rayanerayouna/ETLpipelines.git
    cd Online-Retail-ETL
    ```
 2. Install dependencies:
